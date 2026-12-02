@@ -28,7 +28,6 @@
   "vein.create_ore_excavation_plus.lava_overworld": "Lava Overworld",
 
 
-  "_": "<--- advancements --->",
   "advancement.create_ore_excavation_plus.vein_finder": "Veins?",
   "advancement.create_ore_excavation_plus.vein_finder.desc": "Make a vein finder",
   "advancement.create_ore_excavation_plus.drilling_machine": "Let's drill",
